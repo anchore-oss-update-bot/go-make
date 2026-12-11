@@ -95,7 +95,7 @@ tools:
   # used for creating GitHub releases in CI
   - name: gh
     version:
-      want: v2.106.0
+      want: v2.106.1
     method: github-release
     with:
       repo: cli/cli
